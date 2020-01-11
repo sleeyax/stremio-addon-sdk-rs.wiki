@@ -28,7 +28,7 @@ fn handler(req: Request) -> Result<impl IntoResponse, NowError> {
 
 ## Configuration file
 Add a `now.json` file to your project root folder:
-```json
+```
 {
   "version": 2,
   "name": "my-awesome-addon"
