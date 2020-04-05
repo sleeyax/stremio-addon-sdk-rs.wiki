@@ -4,7 +4,7 @@ This SDK supports now.sh deployments out of the box. You do not need any additio
 To follow along, we're assuming you have the following project structure:
 ```
 src
- - main.js
+ - main.rs
 Cargo.lock
 Cargo.toml
 ```
