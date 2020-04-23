@@ -4,3 +4,4 @@
 
 ## Deployment
 * [Deploy to now.sh](https://github.com/sleeyax/stremio-addon-sdk/wiki/Now)
+* [Deploy to heroku](https://github.com/sleeyax/stremio-addon-sdk/wiki/Heroku)
